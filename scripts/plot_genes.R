@@ -38,7 +38,7 @@ p1 <- ggplot(genes, aes(x = length_bp, y = gc_percent, label = gene, color = gen
   geom_point(size = 4) +
   geom_text(vjust = -1.2, show.legend = FALSE) +
   scale_color_manual(values = gene_colors) +
-  scale_y_continuous(expand = expansion(mult = 0.1)) +
+  scale_y_continuous(expand = expansion(mult = 0.2)) +
   labs(
     title = "Transcript length vs GC content",
     x = "Transcript length (bp)",
