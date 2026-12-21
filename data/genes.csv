@@ -1,0 +1,5 @@
+id,length_bp,gc_percent,orf_count,longest_orf_start,longest_orf_end,longest_orf_strand,longest_orf_frame,longest_orf_length_bp,protein_length_aa
+NM_000207.3,465,63.87,2,60,392,+,3,333,110
+NM_000518.5,628,51.27,7,51,494,+,3,444,147
+NM_000546.6,2512,53.38,31,143,1324,+,2,1182,393
+NM_002046.7,1285,56.11,15,77,1084,+,2,1008,335
